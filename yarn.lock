@@ -614,8 +614,8 @@ js-tokens@^4.0.0:
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-4.0.0.tgz#19203fb59991df98e3a287050d4647cdeaf32499"
 
 js-yaml@^4.1.0:
-  version "4.3.2"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.3.2.tgz#8e44fb14a2643c59726bb15787b5f1512cb3d3fb"
+  version "4.4.1"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.4.1.tgz#7bd3bb0b0f185ed3a1dcbd9d58990027c918a2f8"
   dependencies:
     argparse "^2.0.1"
 
